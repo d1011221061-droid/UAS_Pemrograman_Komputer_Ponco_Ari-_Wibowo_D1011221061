@@ -1,0 +1,8 @@
+Ringkasan hasil analisis Ponco Ari Wibowo (D1011221061)
+Tema D - Subvarian D1
+Kapasitas hasil parameter yang digunakan: 2507.92 smp/jam
+Volume puncak: 2443.05 smp/jam (16:00-17:00)
+DS maksimum: 0.974
+LOS pada jam puncak: E
+
+Catatan: faktor penyesuaian kapasitas dan EMP harus diverifikasi dengan tabel PKJI 2023.
